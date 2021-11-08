@@ -1,6 +1,6 @@
 Flask Framework에 대한 정보를 공유합니다.
 
-## 사용자가 선택한 리스트 받기
+# 사용자가 선택한 리스트 받기
 ```html
 <form method="post" action="{{ url_for('test') }}">
   <p>Color</p>
@@ -13,7 +13,7 @@ Flask Framework에 대한 정보를 공유합니다.
 request.form.getlist("color")
 ```
 
-## render_template으로 python에서 js로 list넘겨주기
+# render_template으로 python에서 js로 list넘겨주기
 hidden tag에 value로 전달하면 된다.
 ```python
 check_str = "|".join(check_list)
