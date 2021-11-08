@@ -22,3 +22,11 @@ https://docs.python.org/ko/3/library/asyncio-task.html
 # property 활용해서 getter, setter 구현하기
 
 https://dojang.io/mod/page/view.php?id=2476
+
+# post request 시 json body 넘겨주기
+https://stackoverflow.com/questions/9733638/how-to-post-json-data-with-python-requests
+```python
+import requests as req
+data = {"k":v}
+resp = req.post(URL, json=data)
+```
