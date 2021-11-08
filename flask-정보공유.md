@@ -1,4 +1,3 @@
-### Overview
 Flask Framework에 대한 정보를 공유합니다.
 
 ## 사용자가 선택한 리스트 받기
