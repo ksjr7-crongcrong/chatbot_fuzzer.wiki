@@ -13,3 +13,14 @@ Flask Framework에 대한 정보를 공유합니다.
 ```python
 request.form.getlist("color")
 ```
+
+## render_template으로 python에서 js로 list넘겨주기
+hidden tag에 value로 전달하면 된다.
+```python
+check_str = "|".join(check_list)
+return render_template('auto_check.html', check_list=check_list, check_str=check_str)
+```
+```javascript
+check_str = document.getElementById("checkToken").value;
+check_list = check_str.split("|");
+```
