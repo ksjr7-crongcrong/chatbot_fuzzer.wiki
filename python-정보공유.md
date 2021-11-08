@@ -4,3 +4,9 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
 count = [1,2,3,4]
 count.map(x=>x*2) // [2,4,6,8]
 ```
+
+# 누적값 계산 할 때 reduce 활용하기
+
+https://www.daleseo.com/python-functools-reduce/
+
+~우리 코드에선 sum이 더 잘 맞았을 것 같은데~
