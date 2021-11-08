@@ -18,3 +18,7 @@ https://www.daleseo.com/python-functools-reduce/
 asyncio 모듈 이용하기, 코루틴이라고 따로 부르는 말이 있는 것 같다.
 
 https://docs.python.org/ko/3/library/asyncio-task.html
+
+# property 활용해서 getter, setter 구현하기
+
+https://dojang.io/mod/page/view.php?id=2476
