@@ -21,3 +21,12 @@ import requests as req
 data = {"k":v}
 resp = req.post(URL, json=data)
 ```
+
+# 한국어 가짜 개인정보 얻는 방법
+Faker 라이브러리를 사용한다.
+https://faker.readthedocs.io/en/master/locales/ko_KR.html#faker-providers-address
+```python
+from faker import Faker
+fake = Faker('ko_KR')
+fake.name()
+```
