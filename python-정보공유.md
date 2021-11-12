@@ -1,8 +1,8 @@
-# 누적값 계산 할 때 reduce 활용하기
+# reduce 활용하기
 
 https://www.daleseo.com/python-functools-reduce/
 
-~우리 코드에선 sum이 더 잘 맞았을 것 같은데~
+~ sum 대용으로 쓰려다가 비효율적이여서 sum으로 다시 복구했다. ~
 
 # async, await 활용하기
 
