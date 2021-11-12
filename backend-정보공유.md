@@ -25,9 +25,3 @@ ttl 1분 설정하면 곧 온다
 RECORD 설정이 잘 되어있는지 아래 링크로 들어가 확인 가능하다.
 https://toolbox.googleapps.com/apps/dig/
 
-# flask standalone 일 때 ssl 인증서 추가 방법
-https://bits.mdminhazulhaque.io/python/run-flask-app-with-let%27s-encrypt-ssl-certificate.html
-```python
-app.run(host=${host}, port=${port}, ssl_context=(fullchain.pem, privkey.pem))
-```
-
