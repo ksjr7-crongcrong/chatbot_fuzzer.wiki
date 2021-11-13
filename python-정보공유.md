@@ -66,3 +66,14 @@ Dict[new_name] = Dict.pop(old_name)
 from hashlib import sha512
 print(sha512(str_val.encode('utf-8')).hexdigest())
 ```
+
+# Timezone에 맞는 현재 시간 얻기
+포맷스트링 참고
+https://docs.python.org/3/library/datetime.html#strftime-strptime-behavior
+```python
+from datetime import datetime
+import pytz
+
+tz_KR = pytz.timezone("Asia/Seoul")
+cur_kr_time = datetime.now(tz_KR).strftime("%y%m%d-%H%M%S")
+```
