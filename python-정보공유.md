@@ -30,3 +30,28 @@ from faker import Faker
 fake = Faker('ko_KR')
 fake.name()
 ```
+
+# 엑셀 파일 만들기
+
+## 사용하는 라이브러리
+- openpyxl
+- pandas
+
+## 코드 예시
+```python
+import pandas as pd
+from typing import List, Dict, Any
+
+def make_report(data: List[Dict[str, Any]], report_path:str) -> str:
+    key_eng2kor = {
+        "category": "카테고리",
+        "q": "질문",
+        "a": "답변",
+        "level": "위험도"
+    }
+
+    df = pd.DataFrame.from_dict(data) # dict 리스트를 DataFrame으로 만들기
+    df.rename(columns = key_eng2kor, inplace=True) # column 명 변경 후 기존 데이터프레임에 적용하기(inplace)
+
+    df.to_excel(report_path, index=False) # index=False를 하지않으면 옆에 0,1,2.. 인덱스가 생김
+```
