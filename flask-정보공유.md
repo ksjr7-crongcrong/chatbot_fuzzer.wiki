@@ -30,3 +30,27 @@ return render_template('auto_check.html', check_list=check_list, check_str=check
 check_str = document.getElementById("checkToken").value;
 check_list = check_str.split("|");
 ```
+
+# 파일 다운로드 구현하기
+```python
+@app.route('/download')
+def downloadFile ():
+    return send_file(path, as_attachment=True)
+```
+
+# URL을 동적으로 할당하기
+```python
+'''
+@app.route('/~~/<int:param>)
+def func_name(param):
+    pass
+'''
+url_for('func_name', param=param)
+```
+
+# 에러 페이지로 보내버리기
+```
+from flask import abort
+if cond:
+    abort(404)
+```
