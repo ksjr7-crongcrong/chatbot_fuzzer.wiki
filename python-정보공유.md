@@ -24,6 +24,7 @@ resp = req.post(URL, json=data)
 
 # 한국어 가짜 개인정보 얻는 방법
 Faker 라이브러리를 사용한다.
+
 https://faker.readthedocs.io/en/master/locales/ko_KR.html#faker-providers-address
 ```python
 from faker import Faker
@@ -69,6 +70,7 @@ print(sha512(str_val.encode('utf-8')).hexdigest())
 
 # Timezone에 맞는 현재 시간 얻기
 포맷스트링 참고
+
 https://docs.python.org/3/library/datetime.html#strftime-strptime-behavior
 ```python
 from datetime import datetime
