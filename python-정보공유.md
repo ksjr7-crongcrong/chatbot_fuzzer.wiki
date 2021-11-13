@@ -55,3 +55,8 @@ def make_report(data: List[Dict[str, Any]], report_path:str) -> str:
 
     df.to_excel(report_path, index=False) # index=False를 하지않으면 옆에 0,1,2.. 인덱스가 생김
 ```
+
+# Dictionary Key 이름 바꾸기
+```python
+Dict[new_name] = Dict.pop(old_name)
+```
