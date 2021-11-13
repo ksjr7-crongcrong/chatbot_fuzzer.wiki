@@ -60,3 +60,9 @@ def make_report(data: List[Dict[str, Any]], report_path:str) -> str:
 ```python
 Dict[new_name] = Dict.pop(old_name)
 ```
+
+# python에서 hash값 얻기
+```python
+from hashlib import sha512
+print(sha512(str_val.encode('utf-8')).hexdigest())
+```
