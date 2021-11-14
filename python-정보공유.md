@@ -79,3 +79,20 @@ import pytz
 tz_KR = pytz.timezone("Asia/Seoul")
 cur_kr_time = datetime.now(tz_KR).strftime("%y%m%d-%H%M%S")
 ```
+
+# 엑셀 행 크기 자동 조절하기
+한글의 크기가 제대로 처리되지 않는 것 같아서 2배로 하였지만
+
+영어만 있는 데이터라면 *2를 빼는 것이 더 확실
+```python
+    writer = pd.ExcelWriter(report_path + cur_kr_time + EXT)
+
+    df.to_excel(writer, sheet_name='분석 결과', index=False)
+    
+    for col in df:
+        col_width = max(df[col].astype(str).map(len).max(), len(col))
+        col_idx = df.columns.get_loc(col)
+        writer.sheets['분석 결과'].set_column(col_idx, col_idx, col_width * 2)
+    
+    writer.save()
+```
